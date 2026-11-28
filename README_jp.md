@@ -12,7 +12,7 @@
 kumu 追加 github.com/suru-lang/web
 ```
 
-HTTP(suru-lang/http)・雛形(suru-lang/template)・台帳(suru-lang/orm)も依存として一緒に入ります。する 本体は 0.11.0 以上が要ります(【道】が準クォートを、文脈と道筋がフィールドの型を書いた組を使い、セッションの署名に「ハッシュ」の HMAC-SHA256 を使うため)。
+HTTP(suru-lang/http)・雛形(suru-lang/template)・台帳(suru-lang/orm)も依存として一緒に入ります。する 本体は 0.13.0 以上が要ります(要素が1つのリストを `だけ` で、JSON の物を【JSON物】で書き、【道】が準クォートを、文脈と道筋がフィールドの型を書いた組を使い、セッションの署名に「ハッシュ」の HMAC-SHA256 を使うため)。
 
 ## プロジェクトを始める
 
@@ -340,7 +340,7 @@ kumu 文書                                                            # docs/ap
 pip install -r docs/requirements.txt && sphinx-build docs docs/_build   # docs/_build に HTML
 ```
 
-`docs/` と `.readthedocs.yaml` は `kumu 文書 --雛形`(する 0.11.0 以上)で書きました。Read the Docs はビルドのたびに kumu 0.11.0 を取ってきて `kumu 文書 --出力 docs/api` を動かしてから Sphinx を動かすので、作ったページはコミットしません。エディタのホバーにも同じ説明が出ます。
+`docs/` と `.readthedocs.yaml` は `kumu 文書 --雛形`(する 0.11.0 以上)で書きました。Read the Docs はビルドのたびに kumu 0.13.0 を取ってきて `kumu 文書 --出力 docs/api` を動かしてから Sphinx を動かすので、作ったページはコミットしません。エディタのホバーにも同じ説明が出ます。
 
 ## 試験
 
