@@ -12,7 +12,7 @@ In a [kumu](https://github.com/suru-lang/suru#building-projects-kumu) project:
 kumu 追加 github.com/suru-lang/web
 ```
 
-HTTP (suru-lang/http), 雛形 (suru-lang/template) and 台帳 (suru-lang/orm) come with it as dependencies. Suru 0.11.0 or later is needed (【道】 is a quasi-quote, 文脈 and 道筋 are records with field types, and sessions are signed with HMAC-SHA256 from 「ハッシュ」).
+HTTP (suru-lang/http), 雛形 (suru-lang/template) and 台帳 (suru-lang/orm) come with it as dependencies. Suru 0.13.0 or later is needed (lists of one are written with `だけ` and JSON objects with 【JSON物】, 【道】 is a quasi-quote, 文脈 and 道筋 are records with field types, and sessions are signed with HMAC-SHA256 from 「ハッシュ」).
 
 ## Starting a project
 
@@ -340,7 +340,7 @@ kumu 文書                                                            # writes 
 pip install -r docs/requirements.txt && sphinx-build docs docs/_build   # HTML in docs/_build
 ```
 
-`docs/` and `.readthedocs.yaml` were written by `kumu 文書 --雛形` (Suru 0.11.0 or later). On every build, Read the Docs downloads kumu 0.11.0, runs `kumu 文書 --出力 docs/api` and then Sphinx, so the generated pages are not committed. The editor hover shows the same descriptions.
+`docs/` and `.readthedocs.yaml` were written by `kumu 文書 --雛形` (Suru 0.11.0 or later). On every build, Read the Docs downloads kumu 0.13.0, runs `kumu 文書 --出力 docs/api` and then Sphinx, so the generated pages are not committed. The editor hover shows the same descriptions.
 
 ## Tests
 

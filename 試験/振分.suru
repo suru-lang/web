@@ -97,7 +97,7 @@ r を 本文文字列にする とは r の 本文 を 文字列にする
 
 JSON試験する は 真偽 の 動作
 JSON試験する とは 以下の手順です
-  r とは （（「名前」 と （「柿」 の JSON内のJSON文字列） の JSON内のJSON項目） を 空 に 挿入する） の JSON内のJSON物 を JSON返答した 結果
+  r とは （（「名前」 と （「柿」 の JSON内のJSON文字列） の JSON内のJSON項目） だけ） の JSON内のJSON物 を JSON返答した 結果
   （r の 見出し から 「Content-Type」 を HTTP内の見出し取得する） を 「application/json; charset=utf-8」 に 一致確認する
   （r を 本文文字列にする） を 「{"名前":"柿"}」 に 一致確認する
   以上です
